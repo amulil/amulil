@@ -1,42 +1,51 @@
-name: Generate Hero SVG
+name: Refresh profile content
 
 on:
   schedule:
-    - cron: '0 0 * * *' # Run daily at midnight
-  workflow_dispatch: # Allow manual trigger
+    - cron: '17 0 * * *' # daily after the hourly blog sync
+  workflow_dispatch:
   push:
     branches:
       - main
     paths:
+      - '.github/blog-posts.md'
       - 'scripts/**'
+      - 'assets/fonts/**'
+      - 'package.json'
+      - 'package-lock.json'
+
+concurrency:
+  group: refresh-profile-content
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
     permissions:
       contents: write
 
     steps:
-      - name: Checkout repo
+      - name: Checkout
         uses: actions/checkout@v5
 
       - name: Setup Node.js
         uses: actions/setup-node@v5
         with:
           node-version: '24'
+          cache: npm
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
-      - name: Generate SVG using pretext
+      - name: Generate SVG assets and README blocks
         run: npm run build:svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit and push if changed
+      - name: Commit refreshed content
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          git add hero.svg
-          git commit -m "chore: update hero svg via pretext" || exit 0
+          git add assets README.md
+          git commit -m "chore: refresh profile content" || exit 0
           git push

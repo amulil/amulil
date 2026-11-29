@@ -5,15 +5,19 @@ on:
     - cron: '0 * * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   update-readme-with-blog:
-    name: Update this repos README with latest blog posts
+    name: Update the blog source index
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
       - name: Pull in blog's posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           max_post_count: "6"
           feed_list: "https://rss.lilydjwg.me/zhihuzhuanlan/zefoa"
+          readme_path: "./.github/blog-posts.md"
