@@ -4,5 +4,5 @@
 - [使用 vLLM Production Stack 快速在单卡上部署多个 Embedding 模型实例](https://zhuanlan.zhihu.com/p/1933293478537832220)
 - [cleanvllm: 从 0 到 1 构建一个 vLLM](https://zhuanlan.zhihu.com/p/1919829961650450929)
 - [GPU编程自学指南 - 03 分块矩阵乘法（Tiled）](https://zhuanlan.zhihu.com/p/1918791093283192915)
-- [GPU 编程自学指南](https://zhuanlan.zhihu.com/p/1895263252351815084)
+- [GPU 编程自学指南](https://zhuanlan.zhihu.com/p/1895263262351815084)
 <!-- BLOG-POST-LIST:END -->
