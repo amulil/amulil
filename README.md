@@ -40,7 +40,7 @@
 <a href="https://zhuanlan.zhihu.com/p/1933293478537832220"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/writing/w-03-dark.svg"><img src="./assets/writing/w-03-light.svg" width="846" alt="使用 vLLM Production Stack 快速在单卡上部署多个 Embedding 模型实例 · 2025.07 — read on Zhihu"></picture></a>
 <a href="https://zhuanlan.zhihu.com/p/1919829961650450929"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/writing/w-04-dark.svg"><img src="./assets/writing/w-04-light.svg" width="846" alt="cleanvllm: 从 0 到 1 构建一个 vLLM · 2025.07 — read on Zhihu"></picture></a>
 <a href="https://zhuanlan.zhihu.com/p/1918791093283192915"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/writing/w-05-dark.svg"><img src="./assets/writing/w-05-light.svg" width="846" alt="GPU编程自学指南 - 03 分块矩阵乘法（Tiled） · 2025.06 — read on Zhihu"></picture></a>
-<a href="https://zhuanlan.zhihu.com/p/1895263252351815084"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/writing/w-06-dark.svg"><img src="./assets/writing/w-06-light.svg" width="846" alt="GPU 编程自学指南 · 2025.06 — read on Zhihu"></picture></a>
+<a href="https://zhuanlan.zhihu.com/p/1895263262351815084"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/writing/w-06-dark.svg"><img src="./assets/writing/w-06-light.svg" width="846" alt="GPU 编程自学指南 · 2025.06 — read on Zhihu"></picture></a>
 <!-- WRITING-CARDS:END -->
 
 
